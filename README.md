@@ -44,7 +44,7 @@ Requires Python 3.10 or later and a Gemini API key from Google AI Studio.
 2. Create and turn on a virtual environment:
    `python3 -m venv .venv` then `source .venv/bin/activate`
 3. Install the libraries:
-   `pip install langgraph openai python-dotenv`
+   `pip install -r requirements.txt`
 4. Create a file called `.env` containing:
    `LLM_API_KEY=your-gemini-key`
 5. Run it:
